@@ -1,0 +1,21 @@
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
+<header class="topbar">
+    <div class="brand">CRITIQ</div>
+    <nav class="topnav">
+        <c:choose>
+            <c:when test="${not empty sessionScope.currentUser}">
+                <a href="${pageContext.request.contextPath}/feed">Home Feed</a>
+                <a href="${pageContext.request.contextPath}/posts/create">Create Post</a>
+                <a href="${pageContext.request.contextPath}/profile">Profile</a>
+                <a href="${pageContext.request.contextPath}/messages">Messages</a>
+                <a href="${pageContext.request.contextPath}/communities">Communities</a>
+                <a href="${pageContext.request.contextPath}/logout">Logout</a>
+            </c:when>
+            <c:otherwise>
+                <a href="${pageContext.request.contextPath}/welcome">Welcome</a>
+                <a href="${pageContext.request.contextPath}/login">Login</a>
+                <a href="${pageContext.request.contextPath}/signup">Sign Up</a>
+            </c:otherwise>
+        </c:choose>
+    </nav>
+</header>

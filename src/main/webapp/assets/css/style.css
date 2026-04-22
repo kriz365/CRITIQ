@@ -1,0 +1,292 @@
+:root {
+    --pink: #ff4fa1;
+    --pink-soft: #ffe3f0;
+    --pink-deep: #ff1986;
+    --black: #101010;
+    --white: #ffffff;
+    --gray: #6d6d6d;
+    --border: #f4b7d2;
+    --shadow: 0 12px 35px rgba(255, 79, 161, 0.14);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(180deg, #fff8fc 0%, #fff 100%);
+    color: var(--black);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: var(--black);
+    color: var(--white);
+}
+
+.brand {
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: 0.12rem;
+    color: var(--pink);
+}
+
+.topnav {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.topnav a:hover {
+    color: var(--pink);
+}
+
+.hero,
+.center-page,
+.dashboard {
+    padding: 2rem;
+}
+
+.hero {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero-card,
+.card,
+.form-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    box-shadow: var(--shadow);
+}
+
+.hero-card {
+    padding: 3rem;
+    background: linear-gradient(135deg, var(--black) 0%, #2a0c1a 100%);
+    color: var(--white);
+    margin-bottom: 2rem;
+}
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.14rem;
+    color: #ffb9d9;
+}
+
+.hero-actions,
+.tags,
+.post-meta {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.feature-grid,
+.community-grid,
+.profile-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.card,
+.form-card {
+    padding: 1.5rem;
+}
+
+.center-page {
+    display: flex;
+    justify-content: center;
+}
+
+.form-card {
+    width: min(820px, 100%);
+}
+
+.wide {
+    width: min(920px, 100%);
+}
+
+.form-grid {
+    display: grid;
+    gap: 1rem;
+}
+
+.two-column {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.full-width {
+    grid-column: 1 / -1;
+    width: 100%;
+}
+
+label {
+    display: grid;
+    gap: 0.45rem;
+    font-weight: 600;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    border-radius: 14px;
+    border: 1px solid #d9d9d9;
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.85rem 1.25rem;
+    border-radius: 999px;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.primary {
+    background: var(--pink);
+    color: var(--white);
+}
+
+.secondary {
+    background: var(--pink-soft);
+    color: var(--black);
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 1.5rem;
+}
+
+.content {
+    display: grid;
+    gap: 1.25rem;
+}
+
+.page-title p,
+.muted {
+    color: var(--gray);
+}
+
+.pill,
+.tag,
+.rating {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.4rem 0.8rem;
+    border-radius: 999px;
+    background: var(--pink-soft);
+    font-size: 0.9rem;
+}
+
+.dark {
+    background: var(--black);
+    color: var(--white);
+}
+
+.tag {
+    background: #fff1f8;
+    border: 1px solid var(--border);
+}
+
+.post-card h2,
+.mini-post strong {
+    margin-bottom: 0.35rem;
+}
+
+.match-row,
+.mini-post {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid #f1d5e2;
+}
+
+.mini-post {
+    flex-direction: column;
+}
+
+.alert {
+    background: #ffe8ef;
+    color: #9d124b;
+    border: 1px solid #ffb9d0;
+    padding: 0.9rem 1rem;
+    border-radius: 14px;
+}
+
+.list-link {
+    display: block;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid #f1d5e2;
+}
+
+.chat-box {
+    min-height: 450px;
+}
+
+.chat-messages {
+    display: grid;
+    gap: 0.85rem;
+    margin-bottom: 1rem;
+}
+
+.message {
+    max-width: 75%;
+    padding: 1rem;
+    border-radius: 18px;
+}
+
+.sent {
+    margin-left: auto;
+    background: var(--pink);
+    color: var(--white);
+}
+
+.received {
+    background: var(--pink-soft);
+}
+
+.message-form {
+    display: grid;
+    gap: 1rem;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 2rem;
+}
+
+@media (max-width: 900px) {
+    .dashboard,
+    .two-column {
+        grid-template-columns: 1fr;
+    }
+
+    .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
